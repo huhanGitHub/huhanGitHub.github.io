@@ -1,4 +1,7 @@
 <script src="{{ base_path }}/assets/js/main.min.js"></script>
 
 {% include analytics.html %}
+{% if page.analytics != false %}
+<script defer src="{{ base_path }}/assets/js/han-site.js" data-endpoint="https://han-site-visits.huhangithub.workers.dev/v1"></script>
+{% endif %}
 {% include /comments-providers/scripts.html %}
